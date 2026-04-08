@@ -1,0 +1,16 @@
+{
+  "name": "dns-resolver",
+  "version": "1.0.1",
+  "description": "This is a lambda used in the cloud installment",
+  "main": "lambda.js",
+  "scripts": {
+    "deploy": "bash deploy.sh"
+  },
+  "author": "Arpad Kish",
+  "license": "ISC",
+  "dependencies": {
+    "dns": "^0.2.2",
+    "pg": "^8.11.2",
+    "aws-sdk": "^2.1400.0"
+  }
+}
